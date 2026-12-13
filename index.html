@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bit Sixty-Six | Software Consulting</title>
+  <meta name="description" content="Bit Sixty-Six maintains, modernizes, and builds software for health insurance, addiction recovery, and mental health research. Based in Russellville, Alabama.">
+  <meta property="og:title" content="Bit Sixty-Six | Software Consulting">
+  <meta property="og:description" content="Modernizing architecture, one bit at a time.">
+  <meta property="og:url" content="https://bitsixtysix.com/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Set the theme before the page draws, so it never flashes the wrong one.
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var theme = saved || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+</head>
+<body>
+  <!-- The logo, drawn once and reused below. The 66 takes the text color of the theme. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="logo" viewBox="0 0 131.5 70">
+      <g transform="translate(-188.51819,-75.575231)">
+        <path fill="#0390d5" d="m 206.16157,75.575231 c -8.56862,0 -9.79648,6.856456 -9.8025,8.322154 l -0.0765,18.571845 c -0.0101,2.451 -2.75878,4.63666 -4.57336,4.61111 -2.07574,-0.0292 -3.00208,1.74017 -3.19102,3.21863 0.18894,1.47847 1.11528,3.2478 3.19102,3.21862 1.81458,-0.0255 4.56326,2.1601 4.57336,4.61112 l 0.0765,18.57184 c 0.006,1.4657 1.23388,8.32215 9.8025,8.32215 h 6.56343 v -5.43214 c 0,0 -3.42133,0.01 -5.24929,0.01 -1.82798,0 -4.26538,-2.18421 -4.26538,-4.02355 v -17.89536 c 0,-2.13801 -2.24508,-6.23306 -6.11642,-7.38256 3.87134,-1.14951 6.11642,-5.24457 6.11642,-7.38257 V 85.021045 c 0,-1.839322 2.4374,-4.023545 4.26538,-4.023545 1.82796,0 5.24929,0.0099 5.24929,0.0099 v -5.432149 z"/>
+        <path fill="#0390d5" d="m 302.23787,75.575231 c 8.56862,0 9.79648,6.856456 9.8025,8.322154 l 0.0765,18.571845 c 0.0101,2.451 2.75878,4.63666 4.57336,4.61111 2.07574,-0.0292 3.00208,1.74017 3.19102,3.21863 -0.18894,1.47847 -1.11528,3.2478 -3.19102,3.21862 -1.81458,-0.0255 -4.56326,2.1601 -4.57336,4.61112 l -0.0765,18.57184 c -0.006,1.4657 -1.23388,8.32215 -9.8025,8.32215 h -6.56343 v -5.43214 c 0,0 3.42133,0.01 5.24929,0.01 1.82798,0 4.26538,-2.18421 4.26538,-4.02355 v -17.89536 c 0,-2.13801 2.24508,-6.23306 6.11642,-7.38256 -3.87134,-1.14951 -6.11642,-5.24457 -6.11642,-7.38257 V 85.021045 c 0,-1.839322 -2.4374,-4.023545 -4.26538,-4.023545 -1.82796,0 -5.24929,0.0099 -5.24929,0.0099 v -5.432149 z"/>
+        <path fill="currentColor" d="m 229.88726,84.144217 c -1.49052,0.01935 -13.41469,0.580287 -13.41469,13.567131 v 23.506572 c 0,0 -0.37114,13.82397 16.82327,13.82397 17.1944,0 18.67947,-8.51144 18.67947,-14.45235 v -7.65483 c 0,-5.49678 -4.44623,-11.70521 -16.20415,-12.07242 -5.42626,-0.16947 -8.98759,2.87556 -8.98759,2.87556 v -6.798032 c 0,0 9e-5,-5.026566 5.88388,-5.026566 5.8838,0 12.90981,-0.171566 12.90981,-0.171566 l 1.94251,-7.597469 H 230.0397 c 0,0 -0.0531,-0.0013 -0.15244,0 z m 4.13205,24.810893 c 6.58833,0 8.3783,3.04651 8.3783,7.08328 0,4.03679 0.87255,10.43917 -6.38061,10.97233 -7.34758,0.5401 -9.39156,-2.32344 -9.39156,-4.9913 v -8.26564 c 0,0 -0.79394,-4.79867 7.39387,-4.79867 z"/>
+        <path fill="currentColor" d="m 269.91751,84.144217 c -1.49052,0.01935 -13.41469,0.580287 -13.41469,13.567131 v 23.506572 c 0,0 -0.37114,13.82397 16.82327,13.82397 17.1944,0 18.67947,-8.51144 18.67947,-14.45235 v -7.65483 c 0,-5.49678 -4.44623,-11.70521 -16.20415,-12.07242 -5.42626,-0.16947 -8.98759,2.87556 -8.98759,2.87556 v -6.798032 c 0,0 9e-5,-5.026566 5.88388,-5.026566 5.8838,0 12.90981,-0.171566 12.90981,-0.171566 l 1.94251,-7.597469 h -17.48007 c 0,0 -0.0531,-0.0013 -0.15244,0 z m 4.13205,24.810893 c 6.58833,0 8.3783,3.04651 8.3783,7.08328 0,4.03679 0.87255,10.43917 -6.38061,10.97233 -7.34758,0.5401 -9.39156,-2.32344 -9.39156,-4.9913 v -8.26564 c 0,0 -0.79394,-4.79867 7.39387,-4.79867 z"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Bit Sixty-Six, back to top">
+        <svg class="brand-logo" aria-hidden="true"><use href="#logo"/></svg>
+        <span class="brand-name">Bit Sixty-Six</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Switch between light and dark theme">
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">// software consulting</p>
+          <h1>Modernizing architecture,<br><span class="accent">one bit at a time.</span></h1>
+          <p class="lede">
+            I maintain, modernize, and build software for organizations in
+            health insurance, addiction recovery, and mental health research.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="mailto:jonathanpierce@bitsixtysix.com">Email me</a>
+            <a class="btn btn-ghost" href="tel:+12564606588">Call 256-460-6588</a>
+          </div>
+        </div>
+
+        <div class="terminal" aria-label="Summary of Bit Sixty-Six">
+          <div class="terminal-bar" aria-hidden="true"><span></span><span></span><span></span><em>bit66 ~ status</em></div>
+<pre class="terminal-body"><code><span class="t-prompt">$</span> bit66 --status
+<span class="t-key">company</span>   Bit Sixty-Six
+<span class="t-key">offers</span>    maintain · modernize · build
+<span class="t-key">focus</span>     health insurance
+          addiction recovery
+          mental health research
+<span class="t-key">based</span>     Russellville, AL
+<span class="t-key">status</span>    <span class="t-ok">● accepting new projects</span>
+<span class="t-prompt">$</span> <span class="cursor" aria-hidden="true"></span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section" id="services">
+      <div class="wrap">
+        <p class="eyebrow">// services</p>
+        <h2>What I do</h2>
+
+        <div class="cards">
+          <article class="card">
+            <p class="card-num">01</p>
+            <h3>Maintain</h3>
+            <p>Keep the systems you depend on running. Bug fixes, security and
+              dependency updates, performance work, and someone who answers
+              when something breaks.</p>
+          </article>
+          <article class="card">
+            <p class="card-num">02</p>
+            <h3>Modernize</h3>
+            <p>Move aging applications onto current frameworks and
+              infrastructure, one piece at a time, without stopping the work
+              that runs on them.</p>
+          </article>
+          <article class="card">
+            <p class="card-num">03</p>
+            <h3>Build</h3>
+            <p>New applications, integrations, and internal tools, designed
+              to be easy to change and easy for the next developer to
+              understand.</p>
+          </article>
+        </div>
+
+        <div class="domains">
+          <h3 class="domains-title">Fields I work in</h3>
+          <ul class="tags">
+            <li>Health insurance</li>
+            <li>Addiction recovery</li>
+            <li>Mental health research</li>
+          </ul>
+          <p class="muted">
+            Software in these fields handles sensitive data and serves people
+            at hard moments. I build with both of those in mind.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section section-alt" id="about">
+      <div class="wrap about-grid">
+        <div>
+          <p class="eyebrow">// about</p>
+          <h2>One developer, directly</h2>
+        </div>
+        <div class="about-copy">
+          <!-- TODO: replace with Jonathan's bio (background, experience, what he cares about). -->
+          <p>
+            Bit Sixty-Six is run by Jonathan Pierce, a software developer based
+            in Russellville, Alabama. When you work with Bit Sixty-Six, you
+            work with me: no account managers, no handoffs.
+          </p>
+          <div class="side-quest">
+            <p class="card-num">// side quest</p>
+            <p>Also in development: an original game from Bit Sixty-Six. More soon.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="wrap">
+        <p class="eyebrow">// contact</p>
+        <h2>Let's talk about your project</h2>
+        <p class="lede">Email or call. I'll get back to you within one business day.</p>
+
+        <div class="contact-grid">
+          <a class="contact-card" href="mailto:jonathanpierce@bitsixtysix.com">
+            <span class="card-num">email</span>
+            <span class="contact-value">jonathanpierce@bitsixtysix.com</span>
+          </a>
+          <a class="contact-card" href="tel:+12564606588">
+            <span class="card-num">phone</span>
+            <span class="contact-value">256-460-6588</span>
+          </a>
+          <div class="contact-card">
+            <span class="card-num">location</span>
+            <span class="contact-value">Russellville, Alabama</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>&copy; <span id="year">2026</span> Bit Sixty-Six</span>
+      <span class="muted mono">{ modernizing architecture, one bit at a time }</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.querySelector(".theme-toggle").addEventListener("click", function () {
+      var next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+      document.documentElement.dataset.theme = next;
+      localStorage.setItem("theme", next);
+    });
+  </script>
+</body>
+</html>
