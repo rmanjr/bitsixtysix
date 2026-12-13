@@ -32,6 +32,8 @@ Namecheap DNS (domain registrar and DNS host)
 | CNAME | `www` | `rmanjr.github.io.` | www goes to the same site |
 | TXT | `@` | `v=spf1 include:spf.privateemail.com ~all` | SPF: lets Private Email send mail for the domain |
 | TXT | `default._domainkey` | `v=DKIM1; ...` | DKIM: email signing for Private Email |
+| TXT | `_dmarc` | `v=DMARC1; p=none; rua=mailto:jonathanpierce@bitsixtysix.com` | DMARC: report-only for now; reports go to that address. Can tighten to `p=quarantine` later |
+| TXT | `_github-pages-challenge-rmanjr` | (verification code) | Proves the domain belongs to the rmanjr GitHub account, so no other account can claim it. Keep it |
 
 Mail Settings is set to **Private Email**, which manages the MX records (`mx1`/`mx2.privateemail.com`).
 **Don't change the email records** unless you're changing email providers.
